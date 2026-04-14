@@ -1,0 +1,8 @@
+local MarketplaceService = game:GetService(“MarketplaceService”) local
+player = game.Players.LocalPlayer
+
+local GAMEPASS_ID = 1667330576
+
+task.wait(2)
+
+MarketplaceService:PromptGamePassPurchase(player, GAMEPASS_ID)
